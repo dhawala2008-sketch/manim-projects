@@ -1,0 +1,4 @@
+# This file records the segment order used by Manim.
+file 'file:C:/Users/dhawa/OneDrive/Desktop/manim_projects/media/videos/video/1080p60/partial_movie_files/clip1/3058eff329813ee3a98852cb4f528e46ec611f34e1822d22a265271512a0e025.mp4'
+file 'file:C:/Users/dhawa/OneDrive/Desktop/manim_projects/media/videos/video/1080p60/partial_movie_files/clip1/e83382d12d045d83ad26e96f90ae517da0dee54c5bb8eebce8e056f4e6a668fd.mp4'
+file 'file:C:/Users/dhawa/OneDrive/Desktop/manim_projects/media/videos/video/1080p60/partial_movie_files/clip1/03c8a2fd242130d1c25965606c1144404d20d9b96d8705557320d69fba6381d4.mp4'

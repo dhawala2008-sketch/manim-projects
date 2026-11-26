@@ -1,0 +1,65 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDEs and editors
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Cache directories
+.cache/
+cache/
+tmp/
+temp/
+
+# Machine learning checkpoints and large model files
+checkpoints/
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+
+# Large data files (uncomment if you want to ignore these)
+# data/raw/
+# data/processed/
+# *.csv
+# *.tsv
+# *.parquet
+
+# Generated outputs
+outputs/
+runs/
+wandb/
+
+# Generated structures (optional)
+# *.pdb
+# *.cif
+# *.mmcif
