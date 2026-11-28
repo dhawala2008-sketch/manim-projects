@@ -1,4 +1,4 @@
-This is a collection of MANIM projects that I made while making the project for Vigyan Gyan Samhita by Stemvibe.
+This is a collection of MANIM projects that I made while making the project for Vedant Ganit Samanavya by Stemvibe.
 
 
 A collection of Python scripts that use Manim Community to animate ideas around phyllotaxis, the golden ratio and Fibonacci numbers.
